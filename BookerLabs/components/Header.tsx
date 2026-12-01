@@ -12,7 +12,7 @@ export default function Header({ isFront, activeMenu }: { isFront: boolean; acti
         <div className="container">
           <h3 style={{ textAlign: "center", color: "#eee", margin: ".7em" }}>
             BookerLAB is currently closed for the holidays, and not fulfilling orders. If you need technical
-            assistance, please email us at <a href="”mailto:Info@BookerLAB.com”">Info@BookerLAB.com</a>.
+            assistance, please email us at <a href="mailto:Info@BookerLAB.com">Info@BookerLAB.com</a>.
           </h3>
         </div>
       </div>
