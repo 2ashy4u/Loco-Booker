@@ -1,0 +1,13 @@
+/* Static stand-ins for state the WordPress jQuery plugins used to set at runtime. */
+
+/* WooCommerce product gallery (flexslider): only the active slide is visible. */
+.woocommerce-product-gallery .flex-viewport {
+  overflow: hidden;
+  position: relative;
+}
+.woocommerce-product-gallery .woocommerce-product-gallery__image:not(.flex-active-slide) {
+  display: none !important;
+}
+.woocommerce-product-gallery .flex-control-thumbs img {
+  cursor: pointer;
+}

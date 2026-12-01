@@ -1,0 +1,5 @@
+/wp-content/plugins/wc-gallery/includes/vendors/flexslider/fonts/wcflexslider-icon.eot
+/wp-content/plugins/wc-gallery/includes/vendors/flexslider/fonts/wcflexslider-icon.woff
+/wp-content/plugins/wc-gallery/includes/vendors/flexslider/fonts/wcflexslider-icon.ttf
+/wp-content/plugins/wc-gallery/includes/vendors/flexslider/fonts/wcflexslider-icon.svg
+/wp-content/plugins/woocommerce/assets/fonts/Inter-VariableFont_slnt

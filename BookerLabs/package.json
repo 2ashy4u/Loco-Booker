@@ -1,0 +1,37 @@
+{
+  "name": "bookerlab-next",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "eslint",
+    "export:wp": "node scripts/export-wp.mjs && node scripts/optimize-assets.mjs"
+  },
+  "dependencies": {
+    "@fontsource/heebo": "^5.3.0",
+    "@fontsource/oswald": "^5.3.0",
+    "@fortawesome/fontawesome-free": "5.8.1",
+    "aos": "^2.3.4",
+    "html-react-parser": "^6.1.10",
+    "next": "^16.4.6",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "resend": "^6.39.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@types/aos": "^3.0.8",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "cheerio": "^1.2.0",
+    "eslint": "^9",
+    "eslint-config-next": "^16.4.6",
+    "lightningcss": "^1.33.0",
+    "sharp": "^0.35.5",
+    "typescript": "^5"
+  }
+}

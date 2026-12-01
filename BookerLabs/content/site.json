@@ -1,0 +1,212 @@
+{
+  "menu": [
+    {
+      "id": "59",
+      "className": "menu-item menu-item-type-post_type menu-item-object-page menu-item-home page_item page-item-11 menu-item-59 nav-item",
+      "title": "Home",
+      "href": "/"
+    },
+    {
+      "id": "63",
+      "className": "menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown menu-item-63 nav-item",
+      "title": "Company",
+      "href": "#",
+      "children": [
+        {
+          "id": "433",
+          "className": "menu-item menu-item-type-post_type menu-item-object-page menu-item-433 nav-item",
+          "title": "About Us",
+          "href": "/company/"
+        },
+        {
+          "id": "399",
+          "className": "menu-item menu-item-type-post_type menu-item-object-page menu-item-399 nav-item",
+          "title": "Our Vibe",
+          "href": "/company/bl-vibe/"
+        }
+      ]
+    },
+    {
+      "id": "68",
+      "className": "menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown menu-item-68 nav-item",
+      "title": "Products",
+      "href": "#",
+      "children": [
+        {
+          "id": "1524",
+          "className": "menu-item menu-item-type-custom menu-item-object-custom menu-item-1524 nav-item",
+          "title": "All Products",
+          "href": "/product-category/products/all-products/"
+        },
+        {
+          "id": "1525",
+          "className": "menu-item menu-item-type-custom menu-item-object-custom menu-item-1525 nav-item",
+          "title": "Amplifiers",
+          "href": "/product-category/products/amplifiers/"
+        },
+        {
+          "id": "1526",
+          "className": "menu-item menu-item-type-custom menu-item-object-custom menu-item-1526 nav-item",
+          "title": "Interfaces",
+          "href": "/product-category/products/interfaces/"
+        },
+        {
+          "id": "1528",
+          "className": "menu-item menu-item-type-custom menu-item-object-custom menu-item-1528 nav-item",
+          "title": "Plug Adapters",
+          "href": "/product-category/products/plug-adapters/"
+        },
+        {
+          "id": "1523",
+          "className": "menu-item menu-item-type-custom menu-item-object-custom menu-item-1523 nav-item",
+          "title": "Cables",
+          "href": "/product-category/products/cables/"
+        },
+        {
+          "id": "1527",
+          "className": "menu-item menu-item-type-custom menu-item-object-custom menu-item-1527 nav-item",
+          "title": "Accessories",
+          "href": "/product-category/products/accessories/"
+        }
+      ]
+    },
+    {
+      "id": "69",
+      "className": "menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown menu-item-69 nav-item",
+      "title": "Support",
+      "href": "#",
+      "children": [
+        {
+          "id": "1558",
+          "className": "menu-item menu-item-type-custom menu-item-object-custom menu-item-1558 nav-item",
+          "title": "Manuals & Quickstart Guides",
+          "href": "/support/#manuals"
+        },
+        {
+          "id": "1559",
+          "className": "menu-item menu-item-type-custom menu-item-object-custom menu-item-1559 nav-item",
+          "title": "FAQs",
+          "href": "/support/#faq"
+        }
+      ]
+    },
+    {
+      "id": "66",
+      "className": "menu-item menu-item-type-post_type menu-item-object-page menu-item-66 nav-item",
+      "title": "Media",
+      "href": "/media/"
+    },
+    {
+      "id": "64",
+      "className": "menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children dropdown menu-item-64 nav-item",
+      "title": "Connect",
+      "href": "#",
+      "children": [
+        {
+          "id": "665",
+          "className": "menu-item menu-item-type-post_type menu-item-object-page menu-item-665 nav-item",
+          "title": "Feedback",
+          "href": "/connect/feedback/"
+        }
+      ]
+    }
+  ],
+  "redirects": [],
+  "paths": [
+    "/",
+    "/2017/12/22/the-legendary-leslie-speaker-cabinet-one-great-machine-decades-of-timeless-sound/",
+    "/2018/03/15/amplified-a-qa-with-bookerlab-founder-tom-ohanlan/",
+    "/2018/09/05/in-memoriam-aretha-franklin/",
+    "/2018/12/01/the-12-days-of-bookerlab-christmas-our-most-wanted-audio-tech-holiday-gifts/",
+    "/2019/04/03/the-story-of-tone-wheel-tech-from-wwi-diplomacy-to-clone-wheel-physics/",
+    "/2019/04/29/midi-for-leslie-speakers/",
+    "/2020/06/30/toms-turntable-the-allman-brothers-band-the-allman-brothers-band/",
+    "/2020/07/20/toms-turntable-sgt-peppers-lonely-hearts-club-band/",
+    "/2020/09/25/toms-turntable-average-white-band/",
+    "/2020/11/04/toms-turntable-dark-side-of-the-moon/",
+    "/2020/11/18/toms-turntable-lynyrd-skynyrd-pronounced-leh-nerd-skin-nerd/",
+    "/2021/01/22/toms-turntable-rumours/",
+    "/2021/06/11/toms-turntable-five-great-tracks/",
+    "/2021/07/20/the-year-that-changed-everything-we-know-about-leslie-speakers/",
+    "/2021/07/26/that-time-chris-stapleton-and-justin-timberlake-rocked-the-hammond-organ/",
+    "/2021/08/06/the-early-days-of-the-leslie-speaker/",
+    "/2021/08/25/toms-turntable-she-rides-with-me/",
+    "/2022/12/21/laurens-hammond-the-development-of-the-hammond-organ-part-i/",
+    "/2023/01/06/hammond-part2/",
+    "/2025/01/16/vintage-music-tech-leaders-sync-up-bookerlab-merges-with-loco-motion-pro-ca/",
+    "/author/mikelocomotionpro-com/",
+    "/author/mikelocomotionpro-com/page/2/",
+    "/blog/",
+    "/category/about-bookerlab/",
+    "/category/remember-when/",
+    "/category/technology/",
+    "/category/toms-turntable/",
+    "/category/uncategorized/",
+    "/company/",
+    "/company/bl-vibe/",
+    "/connect/",
+    "/connect/feedback/",
+    "/manuals/",
+    "/manuals/ac-power-relay/",
+    "/manuals/ampbox-quickstart-guide/",
+    "/manuals/d5-d6-infusion-quickstart-guide/",
+    "/manuals/defender-quickstart-guide/",
+    "/manuals/eby-2-connector-quickstart-guide/",
+    "/manuals/fusion-lbb-quickstart-guide/",
+    "/manuals/fusion-preamp-interface-pedal-quickstart-guide/",
+    "/manuals/fusion-preamp-interface-quickstart-guide/",
+    "/manuals/page/2/",
+    "/manuals/rebellion-amplifier-quickstart-guide/",
+    "/manuals/rendition-quickstart-guide/",
+    "/manuals/sidecar-quickstart-guide/",
+    "/manuals/tb01-quickstart-guide/",
+    "/media/",
+    "/media/page/2/",
+    "/my-account/",
+    "/news/",
+    "/news/big-river-get-down/",
+    "/news/bookerlab-debuts-new-products-at-the-2020-namm-show/",
+    "/news/bookerlab-delivers-on-precision-upgrade-promise-with-new-rebellion-amplifier-and-fusion-preamp-pedal/",
+    "/news/bookerlab-joins-the-vintage-music-market-with-advanced-motor-controller/",
+    "/news/bookerlabs-new-products-and-website-bolster-the-vintage-musical-equipment-market/",
+    "/news/hall-of-fame/",
+    "/news/namm-2022/",
+    "/news/town-magazine-march-2021/",
+    "/news/upstate-business-journal-and-fire-at-will-podcast/",
+    "/product-category/products/",
+    "/product-category/products/accessories/",
+    "/product-category/products/all-products/",
+    "/product-category/products/all-products/page/1/",
+    "/product-category/products/all-products/page/2/",
+    "/product-category/products/amplifiers/",
+    "/product-category/products/cables/",
+    "/product-category/products/interfaces/",
+    "/product-category/products/page/1/",
+    "/product-category/products/page/2/",
+    "/product-category/products/plug-adapters/",
+    "/product/",
+    "/product/11-pin-to-dual-1-4-cable/",
+    "/product/ampbox/",
+    "/product/d5-infusion/",
+    "/product/d6-infusion/",
+    "/product/defender/",
+    "/product/eby2-connector/",
+    "/product/fusion-preamp-interface-pedal/",
+    "/product/fusion-preamp-interface/",
+    "/product/lbb-breakout-box/",
+    "/product/minibox-cable-system/",
+    "/product/page/1/",
+    "/product/page/2/",
+    "/product/rebellion-amplifier/",
+    "/product/rendition/",
+    "/product/sidecar-cable-system/",
+    "/support/",
+    "/videos/",
+    "/videos/bookerlab-made-in-america/",
+    "/videos/sidecar-ampbox-installation/",
+    "/videos/sidecar-outletbox-installation/",
+    "/videos/the-bookerlab-story/",
+    "/videos/video-2/",
+    "/videos/video/"
+  ]
+}

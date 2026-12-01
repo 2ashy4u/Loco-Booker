@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="42px" height="42px" viewBox="0 0 42 42" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 53.2 (72643) - https://sketchapp.com -->
+    <title>Facebook</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M21.3646764,27 L21.3646764,19.9991803 L23.3065182,19.9991803 L23.5638541,17.5866591 L21.3646764,17.5866591 L21.3679755,16.379169 C21.3679755,15.7499463 21.4280481,15.4127944 22.3361471,15.4127944 L23.5501075,15.4127944 L23.5501075,13 L21.6079908,13 C19.2751963,13 18.4541132,14.1703324 18.4541132,16.1384633 L18.4541132,17.5869323 L17,17.5869323 L17,19.9994536 L18.4541132,19.9994536 L18.4541132,27 L21.3646764,27 Z" id="path-1"></path>
+    </defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Header" transform="translate(-1076.000000, -224.000000)">
+            <g id="Social">
+                <g transform="translate(1077.000000, 225.000000)">
+                    <g id="Facebook">
+                        <g id="Icon">
+                            <circle id="Oval-2" stroke="#824D9F" fill="#FFFFFF" fill-rule="nonzero" cx="20" cy="20" r="20"></circle>
+                            <mask id="mask-2" fill="white">
+                                <use xlink:href="#path-1"></use>
+                            </mask>
+                            <use id="Mask" fill="#000000" xlink:href="#path-1"></use>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
